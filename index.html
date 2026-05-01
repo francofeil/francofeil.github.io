@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        @page {
+            size: A4;
+            margin: 15mm 15mm;
+            background-color: #ffffff;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 10pt;
+            line-height: 1.5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #1a3a5f;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        h1 {
+            font-size: 18pt;
+            color: #1a3a5f;
+            margin: 0 0 5px 0;
+            text-transform: uppercase;
+        }
+        .contact-info {
+            font-size: 9pt;
+            color: #666;
+        }
+        h2 {
+            font-size: 12pt;
+            color: #ffffff;
+            background-color: #1a3a5f;
+            padding: 4px 10px;
+            margin: 15px 0 10px 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .section {
+            margin-bottom: 12px;
+        }
+        .job-entry {
+            margin-bottom: 15px;
+        }
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            color: #1a3a5f;
+        }
+        .job-title {
+            font-size: 11pt;
+        }
+        .company-info {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 5px;
+        }
+        ul {
+            margin: 5px 0 10px 18px;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 3px;
+        }
+        .grid-container {
+            display: table;
+            width: 100%;
+        }
+        .grid-row {
+            display: table-row;
+        }
+        .grid-label {
+            display: table-cell;
+            font-weight: bold;
+            width: 130px;
+            padding: 2px 0;
+        }
+        .grid-value {
+            display: table-cell;
+            padding: 2px 0;
+        }
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 9pt;
+        }
+        .signature {
+            margin-top: 40px;
+            border-top: 1px solid #333;
+            width: 200px;
+            margin-left: auto;
+            margin-right: auto;
+            padding-top: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Franco Feil Bantilan Glima</h1>
+        <div class="contact-info">
+            Section 3 Block 13 Lot 34 Phase 1, Belvedere Towne 1 Brgy. Paradahan 1, Tanza Cavite 4108<br>
+            +639063184636 | francoglima@gmail.com
+        </div>
+    </div>
+
+    <h2>Personal Information</h2>
+    <div class="grid-container">
+        <div class="grid-row"><div class="grid-label">Date of Birth:</div><div class="grid-value">October 10, 1983</div></div>
+        <div class="grid-row"><div class="grid-label">Place of Birth:</div><div class="grid-value">Tabon, Bislig, Surigao del Sur</div></div>
+        <div class="grid-row"><div class="grid-label">Citizenship:</div><div class="grid-value">Filipino</div></div>
+        <div class="grid-row"><div class="grid-label">Civil Status:</div><div class="grid-value">Married (Spouse: Jonalyn B. Glima)</div></div>
+        <div class="grid-row"><div class="grid-label">Height/Weight:</div><div class="grid-value">6’0" / 193 lbs</div></div>
+    </div>
+
+    <h2>Skills & Expertise</h2>
+    <div class="section">
+        <strong>Microsoft SQL Server (2005-2019):</strong>
+        <ul>
+            <li>Database Administration, SSRS, T-SQL, DML/DDL Manipulation, Data Warehousing</li>
+            <li>Installation, Setup, Configuration, and Maintenance</li>
+        </ul>
+        <strong>Systems & Operations:</strong>
+        <ul>
+            <li>Windows Server 2003/2008/2012, Windows 10</li>
+            <li>ServiceNow (ITSM), Nagios, Azure Bastion, Commvault, SquaredUp</li>
+            <li>Microsoft Office 2003-2013 (Word, Excel, PowerPoint, Access)</li>
+        </ul>
+    </div>
+
+    <h2>Work Experience</h2>
+
+    <div class="job-entry">
+        <div style="float: right; color: #666;">Dec 2024 – Present</div>
+        <div class="job-title">SQL Database Administrator</div>
+        <div class="company-info">DSV Global Business Services</div>
+        <ul>
+            <li>Health monitoring of on-premise and cloud SQL servers using SquaredUp.</li>
+            <li>Incident, change, and service request handling via ServiceNow.</li>
+            <li>Provisioning SQL server instances (Standalone or Availability Groups).</li>
+            <li>Patch installation and support for critical migrations/deployments.</li>
+        </ul>
+    </div>
+
+    <div class="job-entry">
+        <div style="float: right; color: #666;">July 2018 – Oct 2024</div>
+        <div class="job-title">MS SQL Database Administrator</div>
+        <div class="company-info">NRI Philippines — Taguig City</div>
+        <ul>
+            <li>Daily monitoring via Azure Bastion and Nagios performance metrics.</li>
+            <li>Azure SQL database setup, migration, and upgrades from on-premise.</li>
+            <li>Implementing SQL Server Failover Clusters for high availability.</li>
+            <li>Investigating and resolving complex SQL database incidents and issues.</li>
+        </ul>
+    </div>
+
+    <div class="job-entry">
+        <div style="float: right; color: #666;">Aug 2016 – July 2018</div>
+        <div class="job-title">MS SQL Database Administrator</div>
+        <div class="company-info">BCS Technology International, Ltd. — Makati City</div>
+        <ul>
+            <li>Created automated maintenance jobs for backups, index fragmentation, and statistics updates.</li>
+            <li>Performed code reviews, migrations, and data warehousing tasks.</li>
+            <li>Managed SQL deployments to UAT and Production environments.</li>
+        </ul>
+    </div>
+
+    <div class="job-entry">
+        <div style="float: right; color: #666;">July 2008 – Aug 2016</div>
+        <div class="job-title">Senior Software Engineer</div>
+        <div class="company-info">Accenture, Inc. — Mandaluyong City</div>
+        <ul>
+            <li>Production support for backend operations and SQL object enhancements.</li>
+            <li>Daily database performance monitoring (Memory, CPU, Deadlocks, Timeouts).</li>
+            <li>Managed SQL upgrades (e.g., migrating 2008 to 2014) and compatibility testing.</li>
+        </ul>
+    </div>
+
+    <h2>Educational Background</h2>
+    <div class="grid-container">
+        <div class="grid-row"><div class="grid-label">College:</div><div class="grid-value">STI College - Dasmariñas | BS Information Technology (2004-2008)</div></div>
+        <div class="grid-row"><div class="grid-label">High School:</div><div class="grid-value">Trece Martires City National High School (Graduated 2001)</div></div>
+        <div class="grid-row"><div class="grid-label">Elementary:</div><div class="grid-value">West Rembo Elementary School, Makati City (Graduated 1997)</div></div>
+    </div>
+
+    <div class="footer">
+        I hereby certify that the above information are true to the best of my knowledge.
+        <div class="signature">Franco Feil B. Glima</div>
+        Applicant
+    </div>
+
+</body>
+</html>
